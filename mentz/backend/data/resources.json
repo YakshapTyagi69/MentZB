@@ -1,0 +1,189 @@
+{
+  "skills": [
+    {
+      "slug": "python-fundamentals",
+      "name": "Python Fundamentals",
+      "description": "Core Python syntax, collections, control flow, functions and exceptions.",
+      "concept_tags": ["python-basics", "variables", "control-flow", "functions"]
+    },
+    {
+      "slug": "sql-foundations",
+      "name": "SQL Foundations",
+      "description": "Relational modelling and querying data across tables with joins.",
+      "concept_tags": ["sql-joins", "relational-model", "queries"]
+    },
+    {
+      "slug": "backend-apis",
+      "name": "Backend APIs",
+      "description": "Designing and implementing RESTful HTTP services.",
+      "concept_tags": ["rest-api", "http", "api-design"]
+    },
+    {
+      "slug": "git-collaboration",
+      "name": "Git and Collaboration",
+      "description": "Version control workflow from staging area to pull request.",
+      "concept_tags": ["git", "version-control", "collaboration"]
+    },
+    {
+      "slug": "data-structures",
+      "name": "Data Structures and Complexity",
+      "description": "Complexity analysis and the classic linear and hierarchical structures.",
+      "concept_tags": ["data-structures", "complexity", "algorithms"]
+    }
+  ],
+  "resources": [
+    {
+      "concept_tag": "python-basics",
+      "title": "The Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/index.html",
+      "kind": "doc",
+      "level": "beginner",
+      "source": "Python Software Foundation",
+      "description": "Official end-to-end introduction to the language and standard library."
+    },
+    {
+      "concept_tag": "variables",
+      "title": "Built-in Types",
+      "url": "https://docs.python.org/3/library/stdtypes.html",
+      "kind": "doc",
+      "level": "beginner",
+      "source": "Python Software Foundation",
+      "description": "Reference for numeric, text, sequence, mapping and set types."
+    },
+    {
+      "concept_tag": "control-flow",
+      "title": "More Control Flow Tools",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html",
+      "kind": "doc",
+      "level": "beginner",
+      "source": "Python Software Foundation",
+      "description": "if, for, while, break, continue and function definition syntax."
+    },
+    {
+      "concept_tag": "functions",
+      "title": "Errors and Exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html",
+      "kind": "doc",
+      "level": "beginner",
+      "source": "Python Software Foundation",
+      "description": "try/except/finally, raising exceptions and cleanup actions."
+    },
+    {
+      "concept_tag": "sql-joins",
+      "title": "PostgreSQL: Joined Tables",
+      "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+      "kind": "doc",
+      "level": "intermediate",
+      "source": "PostgreSQL Global Development Group",
+      "description": "Authoritative description of inner, outer and cross join semantics."
+    },
+    {
+      "concept_tag": "sql-joins",
+      "title": "SQL Joins Explained",
+      "url": "https://www.w3schools.com/sql/sql_join.asp",
+      "kind": "tutorial",
+      "level": "beginner",
+      "source": "W3Schools",
+      "description": "Worked examples of each join type against small sample tables."
+    },
+    {
+      "concept_tag": "relational-model",
+      "title": "Database Design Basics",
+      "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+      "kind": "doc",
+      "level": "beginner",
+      "source": "PostgreSQL Global Development Group",
+      "description": "Primary keys, foreign keys and the constraints that model relationships."
+    },
+    {
+      "concept_tag": "queries",
+      "title": "Using EXPLAIN",
+      "url": "https://www.postgresql.org/docs/current/using-explain.html",
+      "kind": "doc",
+      "level": "intermediate",
+      "source": "PostgreSQL Global Development Group",
+      "description": "Reading query plans to understand why a join is slow."
+    },
+    {
+      "concept_tag": "rest-api",
+      "title": "HTTP Request Methods",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods",
+      "kind": "doc",
+      "level": "beginner",
+      "source": "MDN Web Docs",
+      "description": "Semantics, safety and idempotency of each HTTP method."
+    },
+    {
+      "concept_tag": "http",
+      "title": "HTTP Response Status Codes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
+      "kind": "doc",
+      "level": "beginner",
+      "source": "MDN Web Docs",
+      "description": "Complete list of status codes with guidance on when to use them."
+    },
+    {
+      "concept_tag": "api-design",
+      "title": "FastAPI User Guide",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "kind": "tutorial",
+      "level": "intermediate",
+      "source": "FastAPI",
+      "description": "Request validation, dependencies and typed responses in practice."
+    },
+    {
+      "concept_tag": "git",
+      "title": "Pro Git (free book)",
+      "url": "https://git-scm.com/book/en/v2",
+      "kind": "book",
+      "level": "beginner",
+      "source": "git-scm.com",
+      "description": "The standard reference, from basics through branching internals."
+    },
+    {
+      "concept_tag": "version-control",
+      "title": "Git Basics: Recording Changes",
+      "url": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository",
+      "kind": "doc",
+      "level": "beginner",
+      "source": "git-scm.com",
+      "description": "Working directory, staging area and commit lifecycle."
+    },
+    {
+      "concept_tag": "collaboration",
+      "title": "About Pull Requests",
+      "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests",
+      "kind": "doc",
+      "level": "beginner",
+      "source": "GitHub Docs",
+      "description": "How review requests work and what reviewers expect."
+    },
+    {
+      "concept_tag": "data-structures",
+      "title": "Python Data Structures Tutorial",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "kind": "doc",
+      "level": "beginner",
+      "source": "Python Software Foundation",
+      "description": "Lists, stacks, queues, dictionaries and comprehensions."
+    },
+    {
+      "concept_tag": "complexity",
+      "title": "TimeComplexity of Python Operations",
+      "url": "https://wiki.python.org/moin/TimeComplexity",
+      "kind": "doc",
+      "level": "intermediate",
+      "source": "Python Wiki",
+      "description": "Average and worst-case cost of common container operations."
+    },
+    {
+      "concept_tag": "algorithms",
+      "title": "MIT 6.006 Introduction to Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "kind": "course",
+      "level": "intermediate",
+      "source": "MIT OpenCourseWare",
+      "description": "Open lecture series covering complexity, trees, graphs and search."
+    }
+  ]
+}

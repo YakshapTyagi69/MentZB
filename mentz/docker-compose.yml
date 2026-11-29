@@ -1,0 +1,65 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: mentz-db
+    environment:
+      POSTGRES_USER: mentz
+      POSTGRES_PASSWORD: mentz
+      POSTGRES_DB: mentz
+    ports:
+      - "5433:5432"
+    volumes:
+      - mentz_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mentz -d mentz"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    container_name: mentz-redis
+    ports:
+      - "6380:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  backend:
+    build: ./backend
+    container_name: mentz-backend
+    # No env_file: Demo Mode must come up from a fresh checkout with
+    # `docker compose up --build` and no credentials. Every value below falls
+    # back to the application default in app/config.py; if a .env file exists
+    # at the repository root Compose interpolates it, but it is never required.
+    environment:
+      MENTZ_MODE: ${MENTZ_MODE:-demo}
+      DATABASE_URL: postgresql+psycopg://mentz:mentz@db:5432/mentz
+      REDIS_URL: redis://redis:6379/0
+      JWT_SECRET: ${JWT_SECRET:-dev-only-change-me}
+      JWT_EXPIRE_MINUTES: ${JWT_EXPIRE_MINUTES:-1440}
+      RETRIEVAL_TOP_K: ${RETRIEVAL_TOP_K:-3}
+      CHAT_BUFFER_SIZE: ${CHAT_BUFFER_SIZE:-6}
+      # Real Mode only. Ignored while MENTZ_MODE=demo, which forces the local
+      # providers regardless of what is set here.
+      LLM_PROVIDER: ${LLM_PROVIDER:-local}
+      EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-local}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.openai.com/v1}
+      LLM_MODEL: ${LLM_MODEL:-gpt-4o-mini}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-text-embedding-3-small}
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    volumes:
+      - ./backend:/srv/backend
+    command: >-
+      sh -c "python -m app.seed --if-empty && uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"
+
+volumes:
+  mentz_pgdata:

@@ -1,0 +1,235 @@
+{
+  "default_track": "python-fundamentals",
+  "tracks": {
+    "python-fundamentals": {
+      "title": "Python Fundamentals",
+      "keywords": ["python", "programming", "scripting", "coding", "beginner", "software"],
+      "nodes": [
+        {
+          "key": "variables-and-types",
+          "title": "Variables and Types",
+          "summary": "Names, binding, dynamic typing, and the built-in scalar types.",
+          "prerequisites": [],
+          "concept_tags": ["python-basics", "variables"],
+          "estimated_hours": 2.0,
+          "min_level": "beginner",
+          "skippable": true
+        },
+        {
+          "key": "collections",
+          "title": "Lists, Dicts, Sets and Tuples",
+          "summary": "Choosing the right built-in collection and slicing sequences.",
+          "prerequisites": ["variables-and-types"],
+          "concept_tags": ["python-basics", "data-structures"],
+          "estimated_hours": 3.0,
+          "min_level": "beginner",
+          "skippable": true
+        },
+        {
+          "key": "control-flow",
+          "title": "Control Flow",
+          "summary": "Conditionals, loops, break and continue, and significant indentation.",
+          "prerequisites": ["variables-and-types"],
+          "concept_tags": ["control-flow", "python-basics"],
+          "estimated_hours": 2.5,
+          "min_level": "beginner",
+          "skippable": true
+        },
+        {
+          "key": "functions-and-errors",
+          "title": "Functions and Error Handling",
+          "summary": "Defining reusable functions and handling exceptions properly.",
+          "prerequisites": ["control-flow"],
+          "concept_tags": ["functions", "python-basics"],
+          "estimated_hours": 3.0,
+          "min_level": "beginner",
+          "skippable": false
+        },
+        {
+          "key": "version-control",
+          "title": "Track Your Work with Git",
+          "summary": "Staging, committing, branching and pushing your practice code.",
+          "prerequisites": ["functions-and-errors"],
+          "concept_tags": ["git", "version-control"],
+          "estimated_hours": 2.5,
+          "min_level": "beginner",
+          "skippable": false
+        }
+      ]
+    },
+    "backend-apis": {
+      "title": "Backend APIs",
+      "keywords": ["backend", "api", "rest", "fastapi", "server", "http", "microservice", "developer"],
+      "nodes": [
+        {
+          "key": "python-refresher",
+          "title": "Python Refresher",
+          "summary": "The language subset an API author uses every day.",
+          "prerequisites": [],
+          "concept_tags": ["python-basics", "functions"],
+          "estimated_hours": 2.0,
+          "min_level": "beginner",
+          "skippable": true
+        },
+        {
+          "key": "http-and-resources",
+          "title": "HTTP and Resource Modelling",
+          "summary": "URLs as resources and the meaning of each HTTP method.",
+          "prerequisites": ["python-refresher"],
+          "concept_tags": ["rest-api", "http"],
+          "estimated_hours": 3.0,
+          "min_level": "beginner",
+          "skippable": false
+        },
+        {
+          "key": "status-codes-and-errors",
+          "title": "Status Codes and Error Envelopes",
+          "summary": "Signalling success and failure consistently to clients.",
+          "prerequisites": ["http-and-resources"],
+          "concept_tags": ["rest-api", "api-design"],
+          "estimated_hours": 2.0,
+          "min_level": "beginner",
+          "skippable": false
+        },
+        {
+          "key": "persistence-and-joins",
+          "title": "Persistence and SQL Joins",
+          "summary": "Storing normalised data and querying across tables.",
+          "prerequisites": ["status-codes-and-errors"],
+          "concept_tags": ["sql-joins", "relational-model"],
+          "estimated_hours": 4.0,
+          "min_level": "beginner",
+          "skippable": false
+        },
+        {
+          "key": "stateless-auth",
+          "title": "Statelessness and Token Auth",
+          "summary": "Why REST is stateless and how bearer tokens fit that model.",
+          "prerequisites": ["status-codes-and-errors"],
+          "concept_tags": ["rest-api", "api-design"],
+          "estimated_hours": 3.0,
+          "min_level": "intermediate",
+          "skippable": false
+        },
+        {
+          "key": "ship-with-git",
+          "title": "Ship with Git and Reviews",
+          "summary": "Branching strategy, remotes and pull requests for API work.",
+          "prerequisites": ["stateless-auth", "persistence-and-joins"],
+          "concept_tags": ["git", "collaboration"],
+          "estimated_hours": 2.0,
+          "min_level": "beginner",
+          "skippable": false
+        }
+      ]
+    },
+    "sql-foundations": {
+      "title": "SQL Foundations",
+      "keywords": ["sql", "database", "postgres", "query", "analytics", "data"],
+      "nodes": [
+        {
+          "key": "relational-model",
+          "title": "The Relational Model",
+          "summary": "Tables, primary keys, foreign keys and normalisation.",
+          "prerequisites": [],
+          "concept_tags": ["relational-model", "sql-joins"],
+          "estimated_hours": 2.0,
+          "min_level": "beginner",
+          "skippable": true
+        },
+        {
+          "key": "join-types",
+          "title": "Join Types",
+          "summary": "Inner, left, right, full and cross joins and when each applies.",
+          "prerequisites": ["relational-model"],
+          "concept_tags": ["sql-joins", "queries"],
+          "estimated_hours": 3.0,
+          "min_level": "beginner",
+          "skippable": false
+        },
+        {
+          "key": "join-pitfalls",
+          "title": "Join Pitfalls and Performance",
+          "summary": "ON versus WHERE, duplicate rows, self joins and indexing.",
+          "prerequisites": ["join-types"],
+          "concept_tags": ["sql-joins", "queries"],
+          "estimated_hours": 3.0,
+          "min_level": "intermediate",
+          "skippable": false
+        }
+      ]
+    },
+    "data-structures": {
+      "title": "Data Structures and Complexity",
+      "keywords": ["dsa", "algorithms", "interview", "complexity", "leetcode", "structures"],
+      "nodes": [
+        {
+          "key": "complexity",
+          "title": "Big O and Complexity",
+          "summary": "Reading growth rates and reasoning about amortised cost.",
+          "prerequisites": [],
+          "concept_tags": ["complexity", "algorithms"],
+          "estimated_hours": 2.0,
+          "min_level": "beginner",
+          "skippable": false
+        },
+        {
+          "key": "linear-structures",
+          "title": "Arrays, Lists, Stacks, Queues, Hash Tables",
+          "summary": "Trade-offs between contiguous and linked storage.",
+          "prerequisites": ["complexity"],
+          "concept_tags": ["data-structures", "complexity"],
+          "estimated_hours": 4.0,
+          "min_level": "beginner",
+          "skippable": false
+        },
+        {
+          "key": "trees-and-graphs",
+          "title": "Trees and Graphs",
+          "summary": "Binary search trees, balancing, BFS and DFS traversal.",
+          "prerequisites": ["linear-structures"],
+          "concept_tags": ["data-structures", "algorithms"],
+          "estimated_hours": 5.0,
+          "min_level": "intermediate",
+          "skippable": false
+        }
+      ]
+    },
+    "git-collaboration": {
+      "title": "Git and Collaboration",
+      "keywords": ["git", "github", "version", "branching", "collaboration", "teamwork"],
+      "nodes": [
+        {
+          "key": "three-areas",
+          "title": "Working Directory, Staging, Commits",
+          "summary": "The three areas every Git command moves changes between.",
+          "prerequisites": [],
+          "concept_tags": ["git", "version-control"],
+          "estimated_hours": 1.5,
+          "min_level": "beginner",
+          "skippable": false
+        },
+        {
+          "key": "branching-merging",
+          "title": "Branching and Merging",
+          "summary": "Branches, HEAD, merge commits, conflicts and rebasing.",
+          "prerequisites": ["three-areas"],
+          "concept_tags": ["git", "collaboration"],
+          "estimated_hours": 3.0,
+          "min_level": "beginner",
+          "skippable": false
+        },
+        {
+          "key": "remotes-and-reviews",
+          "title": "Remotes and Pull Requests",
+          "summary": "Fetch, pull, push and the review workflow around them.",
+          "prerequisites": ["branching-merging"],
+          "concept_tags": ["git", "collaboration"],
+          "estimated_hours": 2.0,
+          "min_level": "beginner",
+          "skippable": false
+        }
+      ]
+    }
+  }
+}

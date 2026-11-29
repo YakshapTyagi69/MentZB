@@ -1,0 +1,20 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+email-validator==2.2.0
+pydantic-settings==2.7.0
+SQLAlchemy==2.0.36
+psycopg[binary]==3.2.3
+pgvector==0.3.6
+redis==5.2.1
+httpx==0.28.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+# Pinned deliberately. Passlib 1.7.4 reads bcrypt.__about__.__version__, which
+# bcrypt >= 4 removed. Unpinned, the container installs bcrypt 4.x and demo-user
+# seeding dies with "error reading bcrypt version" followed by
+# "password cannot be longer than 72 bytes". 3.2.2 is the last release with the
+# metadata Passlib 1.7.4 expects.
+bcrypt==3.2.2
+python-multipart==0.0.20
+pytest==8.3.4
